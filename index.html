@@ -171,7 +171,7 @@
         font-size: 12px;
       }
       .hint {
-        bottom: 62px;
+        bottom: 50px;
         font-size: 11px;
       }
       .audio-prompt-btn {
@@ -946,8 +946,8 @@
     // Draw "20.11.2026" lying flat on the water surface with gentle perspective tilt + ripples
     function drawWaterDate(c) {
       const waterH = H - waterY;
-      const topY = waterY + waterH * 0.30;
-      const projH = Math.max(30, waterH * 0.44);
+      const topY = waterY + waterH * 0.06;
+      const projH = Math.max(24, waterH * 0.31);
       const srcW = dateCanvas.width;
       const srcH = dateCanvas.height;
 
